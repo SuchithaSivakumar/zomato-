@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+
+<body>
+
+    <style>
+    body {
+  font-family: Arial, sans-serif;
+}
+
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  width: 420px;
+  background: black;
+  color: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.input-box {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  margin-top: 18px;
+  font-size: 15px;
+}
+
+
+.terms {
+  display: flex;
+  margin-top: 20px;
+  font-size: 14px;
+  align-items: flex-start;
+}
+
+.terms input {
+  margin-right: 8px;
+  margin-top: 3px;
+}
+
+.terms span {
+  color: #e03636;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  margin-top: 18px;
+  cursor: not-allowed;
+  font-size: 16px;
+}
+
+.or-line {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 14px;
+  color: white;
+}
+
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+
+.login-text {
+  text-align: center;
+  margin-top: 15px;
+  color: white;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #e03636;
+  text-decoration: none;
+}
+
+</style>
+
+<div class="overlay">
+  <div class="signup-card">
+
+    <div class="header">
+      <h2>Sign up</h2>
+      <span class="close">✖</span>
+    </div>
+
+    <input type="text" placeholder="Full Name" class="input-box">
+    <input type="email" placeholder="Email" class="input-box">
+
+    <div class="terms">
+      <input type="checkbox" id="agree">
+      <label for="agree">
+        I agree to Zomato's 
+        <span>Terms of Service</span>, 
+        <span>Privacy Policy</span> and 
+        <span>Content Policies</span>
+      </label>
+    </div>
+
+    <button class="create-btn">Create account</button>
+
+    <div class="or-line">or</div>
+
+    <button class="google-btn">
+      <a href="https://www.zomato.com/partners/login" target="blank" style="text-decoration: none; color: black;">
+      🌐 Sign in with Google </a>
+      </button>
+
+
+    <p class="login-text">
+      Already have an account? <a href="Log in.html">Log in</a>
+    </p>
+
+  </div>
+</div>
+
+
+   </head> 
+</body>
+</html>

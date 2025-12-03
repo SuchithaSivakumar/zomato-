@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+<body>
+    <style> 
+
+    body {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.login-box {
+  background: black;
+  width: 380px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.login-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-header h2 {
+  color: white;
+  margin: 0;
+  font-size: 24px;
+}
+
+.close-btn {
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+.phone-input {
+  display: flex;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.country {
+  padding: 12px;
+  background: #fafafa;
+  border-right: 1px solid #ddd;
+}
+
+.phone-input input {
+  border: none;
+  padding: 12px;
+  width: 100%;
+  outline: none;
+}
+
+
+.otp-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  background: red;
+  color: white;
+  border-radius: 8px;
+  cursor: not-allowed;
+  font-size: 16px;
+}
+
+
+.or-line {
+  color: white;
+  text-align: center;
+  margin: 20px 0;
+  color: gray;
+}
+
+.or-line span {
+  color: white;
+  padding: 0 10px;
+}
+
+
+.email-btn{
+  width: 100%;
+  padding: 12px;
+  color: black;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  font-size: 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  
+}
+
+ .google-btn {
+  width: 100%;
+  padding: 12px;
+  color: black;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  font-size: 16px;
+  margin-bottom: 10px;
+  cursor: pointer;
+
+ }
+
+.create-text {
+  text-align: center;
+  margin-top: 20px;
+  color: gray;
+}
+
+.create-text a {
+  color: #ff4d4d;
+  text-decoration: none;
+}
+</style> 
+</head>
+
+<div class="overlay">
+  <div class="login-box">
+    <div class="login-header">
+      <h2>Log in</h2>
+      <span class="close-btn">&times;</span>
+    </div>
+
+    <div class="phone-input">
+      <div class="country">
+        🇮🇳 +91 ▼
+      </div>
+      <input type="text" placeholder="Phone number">
+    </div>
+
+    <button class="otp-btn">Send OTP</button>
+
+    <div class="or-line">
+      <span>or</span>
+    </div>
+
+    <button class="email-btn">
+      📩 Continue with Email
+    </button>
+
+    <button class="google-btn">
+      <a href="https://www.zomato.com/partners/login" target="blank" style="text-decoration: none ;color: black  ;">
+      🌐 Sign in with Google</a>
+    </button>
+
+    <p class="create-text">
+      New to Zomato? <a href="create account.html">Create account</a>
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
